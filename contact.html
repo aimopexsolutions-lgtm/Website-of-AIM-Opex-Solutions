@@ -1457,6 +1457,81 @@
     }
 }
 
+    /* ==============================
+           INDUSTRIAL REFERENCE THEME
+           ============================== */
+
+        :root {
+            --navy: #102b49;
+            --navy-light: #183b5d;
+            --steel: #5d7185;
+            --steel-light: #edf1f4;
+            --amber: #e94349;
+            --amber-light: #ff6267;
+            --off-white: #f3f5f6;
+            --text: #253443;
+            --muted: #687887;
+            --border: #dfe5e9;
+        }
+
+        .main-navbar {
+            background: rgba(9, 28, 48, 0.18);
+            border-bottom: 1px solid rgba(255,255,255,0.13);
+            padding: 19px 0;
+            backdrop-filter: blur(8px);
+        }
+
+        .main-navbar .brand-name,
+        .main-navbar .brand-subtitle,
+        .main-navbar .navbar-nav .nav-link:not(.nav-cta) {
+            color: #fff;
+        }
+
+        .main-navbar .brand-symbol {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255,255,255,.85);
+            border-radius: 0;
+        }
+
+        .main-navbar .brand-symbol::after { background: #fff; }
+
+        .main-navbar .navbar-nav .nav-link:hover,
+        .main-navbar .navbar-nav .nav-link.active {
+            color: #ff777b;
+        }
+
+        .main-navbar .nav-cta {
+            background: var(--amber);
+            border-radius: 30px;
+            padding: 12px 23px !important;
+            color: #fff !important;
+        }
+
+        .main-navbar .nav-cta:hover {
+            background: #fff;
+            color: var(--navy) !important;
+        }
+
+        .main-navbar.scrolled {
+            background: rgba(255,255,255,.97);
+            border-bottom-color: rgba(16,43,73,.08);
+            box-shadow: 0 8px 30px rgba(9,28,48,.12);
+            padding: 10px 0;
+        }
+
+        .main-navbar.scrolled .brand-name { color: var(--navy); }
+        .main-navbar.scrolled .brand-subtitle { color: var(--steel); }
+        .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) { color: #405469; }
+        .main-navbar.scrolled .brand-symbol {
+            background: var(--navy);
+            color: #fff;
+            border-color: var(--navy);
+        }
+        .main-navbar.scrolled .brand-symbol::after { background: var(--amber); }
+        .main-navbar.scrolled .navbar-toggler { border-color: var(--border); }
+        .main-navbar.scrolled .navbar-toggler i { color: var(--navy); }
+
     </style>
 </head>
 
@@ -1533,7 +1608,7 @@
                     Looking for engineering consultancy, welding technical support
                     or professional training? Share your requirements with AIM
                     Opex Solutions and let's explore the right way forward.
-                </p><br>
+                </p>
 
                 <div class="breadcrumb-line">
                     <a href="index.html">Home</a>
@@ -2465,7 +2540,7 @@
             }
         }
 
-        
+
 // MESSAGE CHARACTER COUNTER
 
 const messageField = document.getElementById("message");
