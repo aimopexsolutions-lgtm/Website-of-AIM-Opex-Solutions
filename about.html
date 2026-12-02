@@ -139,22 +139,21 @@
             line-height: 1.95;
         }
 
-        /* =====================================
+         /* ==============================
            NAVBAR
-        ===================================== */
+        ============================== */
 
         .main-navbar {
-            background: rgba(9, 28, 48, 0.97);
+            background: rgba(255, 255, 255, 0.97);
             padding: 16px 0;
-            border-bottom: 1px solid rgba(255,255,255,.1);
-            transition: .3s ease;
+            border-bottom: 1px solid rgba(16, 36, 58, 0.07);
+            transition: all 0.3s ease;
             z-index: 1000;
         }
 
         .main-navbar.scrolled {
-            background: rgba(255,255,255,.97);
             padding: 10px 0;
-            box-shadow: 0 8px 30px rgba(9,28,48,.12);
+            box-shadow: 0 5px 25px rgba(16, 36, 58, 0.08);
         }
 
         .brand {
@@ -166,40 +165,41 @@
         .brand-symbol {
             width: 46px;
             height: 46px;
+            background: var(--navy);
+            color: var(--amber);
             display: flex;
             align-items: center;
             justify-content: center;
-            background: transparent;
-            border: 2px solid white;
-            color: white;
             font-family: var(--heading-font);
-            font-size: 17px;
+            font-size: 18px;
             font-weight: 800;
+            border-radius: 8px;
             position: relative;
+            overflow: hidden;
         }
 
         .brand-symbol::after {
             content: "";
             position: absolute;
-            width: 28px;
+            width: 30px;
             height: 3px;
-            background: var(--red);
-            bottom: 7px;
-            left: 7px;
+            background: var(--amber);
+            bottom: 8px;
+            left: 8px;
         }
 
         .brand-name {
-            color: white;
             font-family: var(--heading-font);
             font-weight: 800;
-            font-size: 17px;
+            color: var(--navy);
+            font-size: 18px;
             line-height: 1.2;
         }
 
         .brand-subtitle {
             font-size: 9px;
-            letter-spacing: 1.5px;
-            color: #b6c5d3;
+            letter-spacing: 2px;
+            color: var(--steel);
             font-weight: 700;
             margin-top: 4px;
         }
@@ -209,70 +209,40 @@
         }
 
         .navbar-nav .nav-link {
-            color: #d5dfe8;
-            font-size: 12px;
+            font-size: 13px;
             font-weight: 600;
-            padding: 10px 14px !important;
-            transition: .3s;
+            color: #46596c;
+            padding: 10px 15px !important;
+            transition: 0.3s;
         }
 
         .navbar-nav .nav-link:hover,
         .navbar-nav .nav-link.active {
-            color: var(--red-light);
+            color: var(--amber);
         }
 
         .nav-cta {
-            background: var(--red);
+            background: var(--navy);
             color: white !important;
-            padding: 12px 21px !important;
-            border-radius: 30px;
-            font-size: 11px !important;
-            font-weight: 800 !important;
-            transition: .3s;
+            padding: 12px 20px !important;
+            border-radius: 5px;
+            font-size: 12px !important;
+            font-weight: 700 !important;
+            transition: 0.3s;
         }
 
         .nav-cta:hover {
-            background: white;
+            background: var(--amber);
             color: var(--navy) !important;
         }
 
-        .main-navbar.scrolled .brand-name {
-            color: var(--navy);
-        }
-
-        .main-navbar.scrolled .brand-subtitle {
-            color: var(--steel);
-        }
-
-        .main-navbar.scrolled .brand-symbol {
-            background: var(--navy);
-            border-color: var(--navy);
-        }
-
-        .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) {
-            color: #405469;
-        }
-
-        .main-navbar.scrolled .navbar-nav .nav-link:hover,
-        .main-navbar.scrolled .navbar-nav .nav-link.active {
-            color: var(--red);
-        }
-
         .navbar-toggler {
-            border: 1px solid rgba(255,255,255,.35);
-            padding: 7px 10px;
+            border: 1px solid var(--border);
+            padding: 8px 11px;
         }
 
-        .navbar-toggler i {
-            color: white;
-        }
-
-        .main-navbar.scrolled .navbar-toggler {
-            border-color: var(--border);
-        }
-
-        .main-navbar.scrolled .navbar-toggler i {
-            color: var(--navy);
+        .navbar-toggler:focus {
+            box-shadow: none;
         }
 
         /* =====================================
@@ -1242,77 +1212,168 @@
 
         }
 
+        /* ==============================
+           INDUSTRIAL REFERENCE THEME
+           ============================== */
+
+        :root {
+            --navy: #102b49;
+            --navy-light: #183b5d;
+            --steel: #5d7185;
+            --steel-light: #edf1f4;
+            --amber: #e94349;
+            --amber-light: #ff6267;
+            --off-white: #f3f5f6;
+            --text: #253443;
+            --muted: #687887;
+            --border: #dfe5e9;
+        }
+
+        .main-navbar {
+            background: rgba(9, 28, 48, 0.18);
+            border-bottom: 1px solid rgba(255,255,255,0.13);
+            padding: 19px 0;
+            backdrop-filter: blur(8px);
+        }
+
+        .main-navbar .brand-name,
+        .main-navbar .brand-subtitle,
+        .main-navbar .navbar-nav .nav-link:not(.nav-cta) {
+            color: #fff;
+        }
+
+        .main-navbar .brand-symbol {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255,255,255,.85);
+            border-radius: 0;
+        }
+
+        .main-navbar .brand-symbol::after { background: #fff; }
+
+        .main-navbar .navbar-nav .nav-link:hover,
+        .main-navbar .navbar-nav .nav-link.active {
+            color: #ff777b;
+        }
+
+        .main-navbar .nav-cta {
+            background: var(--amber);
+            border-radius: 30px;
+            padding: 12px 23px !important;
+            color: #fff !important;
+        }
+
+        .main-navbar .nav-cta:hover {
+            background: #fff;
+            color: var(--navy) !important;
+        }
+
+        .main-navbar.scrolled {
+            background: rgba(255,255,255,.97);
+            border-bottom-color: rgba(16,43,73,.08);
+            box-shadow: 0 8px 30px rgba(9,28,48,.12);
+            padding: 10px 0;
+        }
+
+        .main-navbar.scrolled .brand-name { color: var(--navy); }
+        .main-navbar.scrolled .brand-subtitle { color: var(--steel); }
+        .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) { color: #405469; }
+        .main-navbar.scrolled .brand-symbol {
+            background: var(--navy);
+            color: #fff;
+            border-color: var(--navy);
+        }
+        .main-navbar.scrolled .brand-symbol::after { background: var(--amber); }
+        .main-navbar.scrolled .navbar-toggler { border-color: var(--border); }
+        .main-navbar.scrolled .navbar-toggler i { color: var(--navy); }
+
     </style>
 
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-
 <nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
 
-    <div class="container">
+        <div class="container">
 
-        <a class="navbar-brand brand" href="index.html">
+            <!-- BRAND -->
+            <a class="navbar-brand brand" href="index.html">
 
-            <div class="brand-symbol">AIM</div>
-
-            <div>
-                <div class="brand-name">AIM Opex Solutions</div>
-                <div class="brand-subtitle">
-                    ENGINEERING · CONSULTANCY · TRAINING
+                <div class="brand-symbol">
+                    AIM
                 </div>
+
+                <div>
+                    <div class="brand-name">
+                        AIM Opex Solutions
+                    </div>
+
+                    <div class="brand-subtitle">
+                        ENGINEERING · CONSULTANCY · TRAINING
+                    </div>
+                </div>
+
+            </a>
+
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <i class="bi bi-list fs-4"></i>
+
+            </button>
+
+
+            <!-- NAV LINKS -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact Us
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link nav-cta" href="ccontact.html">
+                            Request a Consultation
+                            <i class="bi bi-arrow-up-right ms-1"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
             </div>
-
-        </a>
-
-        <button class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarMenu"
-            aria-controls="navbarMenu"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-
-            <i class="bi bi-list fs-4"></i>
-
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarMenu">
-
-            <ul class="navbar-nav ms-auto align-items-lg-center">
-
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html">Home</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link active" href="about.html">About Us</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="services.html">Services</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="contact.html">Contact Us</a>
-                </li>
-
-                <li class="nav-item ms-lg-2">
-                    <a class="nav-link nav-cta" href="contact.html">
-                        Request a Consultation
-                        <i class="bi bi-arrow-up-right ms-1"></i>
-                    </a>
-                </li>
-
-            </ul>
 
         </div>
 
-    </div>
-
-</nav>
+    </nav>
 
 
 <!-- HERO -->
@@ -2280,102 +2341,113 @@
 
 <script>
 
-    // Navbar scroll effect
+        // ==============================
+        // NAVBAR SCROLL EFFECT
+        // ==============================
 
-    const navbar = document.getElementById("mainNavbar");
+        const navbar = document.getElementById("mainNavbar");
 
-    window.addEventListener("scroll", () => {
+        window.addEventListener("scroll", () => {
 
-        if (window.scrollY > 40) {
-            navbar.classList.add("scrolled");
-        } else {
-            navbar.classList.remove("scrolled");
-        }
-
-    });
-
-
-    // Back to top
-
-    const backToTop = document.getElementById("backToTop");
-
-    window.addEventListener("scroll", () => {
-
-        if (window.scrollY > 450) {
-            backToTop.classList.add("show");
-        } else {
-            backToTop.classList.remove("show");
-        }
-
-    });
-
-    backToTop.addEventListener("click", (event) => {
-
-        event.preventDefault();
-
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-
-    });
-
-
-    // Current year
-
-    document.getElementById("currentYear").textContent =
-        new Date().getFullYear();
-
-
-    // Scroll reveal
-
-    const revealElements = document.querySelectorAll(".reveal");
-
-    const revealObserver = new IntersectionObserver((entries) => {
-
-        entries.forEach(entry => {
-
-            if (entry.isIntersecting) {
-
-                entry.target.classList.add("active");
-
-                revealObserver.unobserve(entry.target);
-
+            if (window.scrollY > 40) {
+                navbar.classList.add("scrolled");
+            } else {
+                navbar.classList.remove("scrolled");
             }
 
         });
 
-    }, {
-        threshold: 0.12
-    });
 
-    revealElements.forEach(element => {
-        revealObserver.observe(element);
-    });
+        // ==============================
+        // BACK TO TOP BUTTON
+        // ==============================
 
+        const backToTop = document.getElementById("backToTop");
 
-    // Close mobile navbar after clicking a link
+        window.addEventListener("scroll", () => {
 
-    document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            const menu = document.getElementById("navbarMenu");
-
-            if (menu.classList.contains("show")) {
-
-                const collapseInstance =
-                    bootstrap.Collapse.getOrCreateInstance(menu);
-
-                collapseInstance.hide();
-
+            if (window.scrollY > 450) {
+                backToTop.classList.add("show");
+            } else {
+                backToTop.classList.remove("show");
             }
 
         });
 
-    });
+        backToTop.addEventListener("click", (event) => {
 
-</script>
+            event.preventDefault();
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+
+        // ==============================
+        // CURRENT YEAR
+        // ==============================
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+
+        // ==============================
+        // SCROLL REVEAL ANIMATION
+        // ==============================
+
+        const revealElements = document.querySelectorAll(".reveal");
+
+        const revealObserver = new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("active");
+
+                    revealObserver.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.12
+        });
+
+
+        revealElements.forEach(element => {
+            revealObserver.observe(element);
+        });
+
+
+        // ==============================
+        // CLOSE MOBILE NAV AFTER CLICK
+        // ==============================
+
+        document.querySelectorAll(".navbar-nav .nav-link").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                const menu = document.getElementById("navbarMenu");
+
+                if (menu.classList.contains("show")) {
+
+                    const collapseInstance =
+                        bootstrap.Collapse.getOrCreateInstance(menu);
+
+                    collapseInstance.hide();
+
+                }
+
+            });
+
+        });
+
+    </script>
 
 </body>
 </html>
