@@ -1531,6 +1531,71 @@
     }
 }
 
+        /* ANIMATED COURSE ANNOUNCEMENT */
+
+.course-announcement {
+    width: 100%;
+    overflow: hidden;
+    background: #102f3a;
+    color: #fff;
+    padding: 11px 0;
+    white-space: nowrap;
+}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: announcementScroll 25s linear infinite;
+}
+
+.announcement-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 55px;
+    font-size: 13px;
+}
+
+.announcement-badge {
+    background: #0099cc;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.announcement-content a {
+    color: #70d9f5;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.announcement-content a:hover {
+    color: #fff;
+}
+
+@keyframes announcementScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.course-announcement:hover .announcement-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .announcement-track {
+        animation: none;
+    }
+}
+
     </style>
 
 </head>
@@ -1627,6 +1692,33 @@
     <!-- ==============================
          HERO SECTION
     ============================== -->
+
+    <!-- ANIMATED COURSE ANNOUNCEMENT BAR -->
+<div class="course-announcement">
+
+    <div class="announcement-track">
+
+        <div class="announcement-content">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#cswip-course"
+               onclick="showComingSoon(); return false;">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="announcement-content" aria-hidden="true">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#cswip-course"
+               onclick="showComingSoon(); return false;">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+    </div>
+
+</div>
 
     <section class="hero-section">
 
