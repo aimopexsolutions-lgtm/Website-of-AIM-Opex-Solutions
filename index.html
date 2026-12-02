@@ -1423,6 +1423,75 @@
             .hero-section::after { transition: none; }
         }
 
+        .coming-soon-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.coming-soon-overlay.active {
+    display: flex;
+}
+
+.coming-soon-modal {
+    background: #fff;
+    max-width: 480px;
+    width: 100%;
+    padding: 45px 30px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+    animation: modalFadeIn 0.3s ease;
+}
+
+.coming-soon-icon {
+    font-size: 38px;
+    color: #0099cc;
+    margin-bottom: 18px;
+}
+
+.coming-soon-modal h2 {
+    font-size: 32px;
+    margin: 15px 0 8px;
+}
+
+.coming-soon-modal h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.coming-soon-modal p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
     </style>
 
 </head>
@@ -1450,7 +1519,7 @@
                     </div>
 
                     <div class="brand-subtitle">
-                        ENGINEERING · CONSULTANCY · TRAINING
+                        ENGINEERING · TECHNICAL · TRAINING
                     </div>
                 </div>
 
@@ -1531,7 +1600,7 @@
                 </div>
 
                 <h1 class="hero-title">
-                    Engineering Consultancy &amp;<br>
+                    Engineering Excellence &amp;<br>
                     <span>Industrial Solutions.</span>
                 </h1>
 
@@ -1547,14 +1616,15 @@
                 <div class="hero-buttons">
 
                     <a href="services.html" class="btn-primary-custom">
-                        Explore Our Engineering Services
+                        Explore Consultancy Services
                         <i class="bi bi-arrow-right"></i>
                     </a>
 
-                    <a href="contact.html" class="btn-outline-custom">
-                        Request a Consultation
+                    <button type="button" class="btn-primary-custom"
+                        onclick="showComingSoon()">
+                        Enquire About Upcoming Batch
                         <i class="bi bi-arrow-up-right"></i>
-                    </a>
+                    </button>
 
                 </div>
 
@@ -2334,6 +2404,36 @@
         <i class="bi bi-arrow-up"></i>
 
     </a>
+    <!-- COMING SOON MODAL -->
+<div class="coming-soon-overlay" id="comingSoonModal">
+    <div class="coming-soon-modal">
+
+        <button class="modal-close" onclick="closeComingSoon()">
+            &times;
+        </button>
+
+        <div class="coming-soon-icon">
+            <i class="bi bi-calendar-event"></i>
+        </div>
+
+        <span class="hero-tag">Upcoming Training Programme</span>
+
+        <h2>Coming Soon!</h2>
+
+        <h4>CSWIP 3.1 Online Coaching</h4>
+
+        <p>
+            Our upcoming CSWIP 3.1 online coaching batch
+            will be announced soon. Stay connected with
+            AIM Opex Solutions for updates.
+        </p>
+
+        <button class="btn-primary-custom" onclick="closeComingSoon()">
+            Got It
+        </button>
+
+    </div>
+</div>
 
 
     <!-- ==============================
@@ -2456,6 +2556,21 @@
         });
 
     </script>
+    <script>
+function showComingSoon() {
+    document.getElementById("comingSoonModal").classList.add("active");
+}
+
+function closeComingSoon() {
+    document.getElementById("comingSoonModal").classList.remove("active");
+}
+
+document.getElementById("comingSoonModal").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeComingSoon();
+    }
+});
+</script>
 
 
 </body>
