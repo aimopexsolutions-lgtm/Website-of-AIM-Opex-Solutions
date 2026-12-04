@@ -1481,6 +1481,116 @@
     }
 }
 
+        /* =====================================
+   COURSE ANNOUNCEMENT MARQUEE
+===================================== */
+
+.course-announcement {
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 40px;
+    background: var(--navy);
+    color: #fff;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    z-index: 1001;
+}
+
+.announcement-track {
+    display: flex;
+    width: max-content;
+    animation: announcementScroll 28s linear infinite;
+}
+
+.announcement-content {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 35px;
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.announcement-badge {
+    background: var(--red);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.announcement-content a {
+    color: #ff8589;
+    font-weight: 800;
+}
+
+.announcement-content a:hover {
+    color: #fff;
+}
+
+@keyframes announcementScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.course-announcement:hover .announcement-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .announcement-track {
+        animation: none;
+    }
+}
+
+        #courseEnquiryModal .modal-content {
+    border: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#courseEnquiryModal .modal-header {
+    background: #102b49;
+    color: #fff;
+    padding: 24px;
+}
+
+#courseEnquiryModal .modal-title {
+    font-weight: 800;
+}
+
+#courseEnquiryModal .btn-close {
+    filter: invert(1);
+}
+
+#courseEnquiryModal .modal-body {
+    padding: 28px;
+}
+
+#courseEnquiryModal .form-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #102b49;
+}
+
+#courseEnquiryModal .form-control {
+    min-height: 45px;
+    border-radius: 6px;
+}
+
+#courseEnquiryModal textarea.form-control {
+    min-height: 90px;
+}
+
 
         
 
@@ -1489,6 +1599,31 @@
 </head>
 
 <body>
+
+     <!-- ANIMATED COURSE ANNOUNCEMENT BAR -->
+<div class="course-announcement">
+
+    <div class="announcement-track">
+
+        <div class="announcement-content">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#courseEnquiryModal">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="announcement-content" aria-hidden="true">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#courseEnquiryModal">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+    </div>
+
+</div>
 
 <nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
 
@@ -1558,7 +1693,7 @@
                     </li>
 
                     <li class="nav-item ms-lg-2">
-                        <a class="nav-link nav-cta" href="ccontact.html">
+                        <a class="nav-link nav-cta" href="contact.html">
                             Request a Consultation
                             <i class="bi bi-arrow-up-right ms-1"></i>
                         </a>
@@ -3372,6 +3507,95 @@
     <i class="bi bi-arrow-up"></i>
 
 </a>
+
+    
+<!-- COURSE ENQUIRY MODAL -->
+<div class="modal fade" id="courseEnquiryModal" tabindex="-1"
+     aria-labelledby="courseEnquiryModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <div>
+                    <span class="section-tag">CSWIP 3.1 ONLINE COACHING</span>
+                    <h5 class="modal-title mt-2" id="courseEnquiryModalLabel">
+                        Course Enquiry
+                    </h5>
+                </div>
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <p class="text-muted mb-4">
+                    Interested in our upcoming CSWIP 3.1 coaching batch?
+                    Share your details and we will get in touch.
+                </p>
+
+                <form action="YOUR_FORM_ENDPOINT" method="POST">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" name="name" class="form-control"
+                                   placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Email Address *</label>
+                            <input type="email" name="email" class="form-control"
+                                   placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">WhatsApp Number *</label>
+                            <input type="tel" name="phone" class="form-control"
+                                   placeholder="Include country code" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Country *</label>
+                            <input type="text" name="country" class="form-control"
+                                   placeholder="Your country" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">City / Nearby City *</label>
+                            <input type="text" name="city" class="form-control"
+                                   placeholder="Your city" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Course of Interest</label>
+                            <input type="text" name="course"
+                                   class="form-control"
+                                   value="CSWIP 3.1 Online Coaching" readonly>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label">Message (Optional)</label>
+                            <textarea name="message" class="form-control"
+                                      rows="3"
+                                      placeholder="Any questions or additional details?"></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary w-100">
+                                Submit Enquiry
+                                <i class="bi bi-arrow-right ms-2"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
 
 
 <!-- BOOTSTRAP JS -->
