@@ -1559,16 +1559,15 @@
    COURSE ENQUIRY MODAL
 ===================================== */
 
-.coming-soon-overlay {
+ .coming-soon-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(7, 24, 43, 0.75);
+    background: rgba(0, 0, 0, 0.65);
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 15px;
     z-index: 9999;
-    overflow-y: auto;
 }
 
 .coming-soon-overlay.active {
@@ -1607,27 +1606,18 @@
     cursor: pointer;
 }
 
-
-
-/* Country Code + Phone */
-.phone-input-group {
-    display: flex;
-    gap: 8px;
+#courseEnquiryForm input {
+    width: 100%;
+    padding: 11px 13px;
     margin-bottom: 12px;
-}
-
-.phone-input-group select {
-    width: 115px;
-    flex-shrink: 0;
-    padding: 11px 8px;
     border: 1px solid #ddd;
     border-radius: 7px;
-    background: #fff;
+    outline: none;
+    font-size: 14px;
 }
 
-.phone-input-group input {
-    flex: 1;
-    min-width: 0;
+#courseEnquiryForm input:focus {
+    border-color: #0099cc;
 }
 
 .enquiry-actions {
@@ -1676,8 +1666,6 @@
         font-size: 22px;
     }
 }
-
-        
 
     </style>
 
