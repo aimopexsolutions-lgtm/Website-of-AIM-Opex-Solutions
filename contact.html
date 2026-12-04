@@ -1799,20 +1799,40 @@
                             autocomplete="tel" required>
                     </div>
                 </div>
-
-
+                    
+                <!--new addition-->
                 <div class="col-md-6">
                     <label class="form-label" for="country">
-                        Country
+                        Country *
                     </label>
 
                     <div class="input-icon-wrap">
                         <i class="bi bi-globe"></i>
-                        <input type="text" class="form-control"
-                            id="country" name="country"
-                            placeholder="Your country"
-                            autocomplete="country-name">
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="country"
+                            name="country"
+                            placeholder="Enter your country"
+                            autocomplete="country-name"
+                            required>
                     </div>
+                    
+                    <div class="col-md-6">
+                        <label for="city" class="form-label">
+                            City *
+                        </label>
+                    
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="city"
+                            name="city"
+                            placeholder="Enter your city"
+                            autocomplete="address-level2"
+                            required>
+                    </div>
+                    <!-- end-->
                 </div>
 
 
