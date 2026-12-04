@@ -1287,6 +1287,202 @@
         .main-navbar.scrolled .navbar-toggler { border-color: var(--border); }
         .main-navbar.scrolled .navbar-toggler i { color: var(--navy); }
 
+/* =====================================
+   CONSULTING NETWORK
+===================================== */
+
+.network-section {
+    background: var(--off-white);
+}
+
+.network-intro {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.network-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.network-card {
+    background: white;
+    height: 100%;
+    padding: 25px 22px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--red);
+    transition: .3s;
+}
+
+.network-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(16,43,73,.07);
+}
+
+.network-card i {
+    font-size: 25px;
+    color: var(--red);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.network-card h3 {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.network-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.network-note {
+    background: var(--navy);
+    color: white;
+    padding: 25px 30px;
+    border-left: 4px solid var(--red);
+    margin-top: 35px;
+}
+
+.network-note p {
+    color: #c3d0dc;
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* =====================================
+   CONSULTANT REGISTRATION FORM
+===================================== */
+
+.consultant-form-section {
+    background: white;
+}
+
+.consultant-form-box {
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--red);
+    box-shadow: 0 12px 35px rgba(16,43,73,.06);
+}
+
+.form-section-heading {
+    color: var(--navy);
+    font-family: var(--heading-font);
+    font-size: 17px;
+    font-weight: 800;
+    margin: 30px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.form-section-heading:first-child {
+    margin-top: 0;
+}
+
+.consultant-form-box .form-label {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.consultant-form-box .form-control,
+.consultant-form-box .form-select {
+    min-height: 48px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 12px;
+    padding: 12px 14px;
+    color: var(--text);
+    box-shadow: none;
+}
+
+.consultant-form-box textarea.form-control {
+    min-height: 110px;
+}
+
+.consultant-form-box .form-control:focus,
+.consultant-form-box .form-select:focus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(16,43,73,.07);
+}
+
+.required-mark {
+    color: var(--red);
+}
+
+.optional-mark {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.form-check-custom {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.form-check-custom input {
+    margin-top: 4px;
+    accent-color: var(--navy);
+}
+
+.form-check-custom label {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.form-help-text {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 7px;
+}
+
+.consultant-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.consultant-submit-btn:hover {
+    background: var(--navy);
+    color: white;
+}
+
+@media(max-width:767px) {
+    .consultant-form-box {
+        padding: 25px 18px;
+    }
+
+    .network-note {
+        padding: 22px;
+    }
+}
+
+        
+
     </style>
 
 </head>
@@ -1848,6 +2044,707 @@
     </div>
 
 </section>
+
+    
+<!-- =====================================
+     TECHNICAL EXPERTISE & CONSULTING NETWORK
+===================================== -->
+
+<section class="section-padding network-section" id="consulting-network">
+
+    <div class="container">
+
+        <div class="network-intro reveal">
+
+            <span class="section-tag">Our Professional Network</span>
+
+            <h2 class="section-title">
+                Our Technical Expertise &amp; Consulting Network
+            </h2>
+
+            <p class="network-description">
+                AIM Opex Solutions adopts a collaborative,
+                multidisciplinary approach to engineering consultancy
+                and industrial technical services.
+            </p>
+
+            <p class="network-description">
+                Led by experienced engineering and management expertise,
+                we aim to bring together a network of qualified
+                professionals, independent consultants and subject
+                matter experts across various industrial disciplines.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="network-card">
+                    <i class="bi bi-fire"></i>
+                    <h3>Welding Engineering Professionals</h3>
+                    <p>
+                        International Welding Engineers (IWE) and
+                        Certified Welding Engineers (CWE).
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+                <div class="network-card">
+                    <i class="bi bi-shield-check"></i>
+                    <h3>Welding Inspection &amp; NDT Specialists</h3>
+                    <p>
+                        Professionals specialising in welding
+                        inspection and Non-Destructive Testing.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+                <div class="network-card">
+                    <i class="bi bi-moisture"></i>
+                    <h3>Metallurgy &amp; Materials Specialists</h3>
+                    <p>
+                        Specialists in metallurgy, materials
+                        engineering and related technical disciplines.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="network-card">
+                    <i class="bi bi-patch-check"></i>
+                    <h3>Quality Management Professionals</h3>
+                    <p>
+                        Professionals in quality management,
+                        certification systems and industrial compliance.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+                <div class="network-card">
+                    <i class="bi bi-building-gear"></i>
+                    <h3>Manufacturing &amp; Fabrication Specialists</h3>
+                    <p>
+                        Specialists in manufacturing operations,
+                        fabrication processes and industrial practices.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+                <div class="network-card">
+                    <i class="bi bi-graph-up-arrow"></i>
+                    <h3>Operational Excellence Professionals</h3>
+                    <p>
+                        Lean, Six Sigma and continuous improvement
+                        professionals supporting operational excellence.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal">
+                <div class="network-card">
+                    <i class="bi bi-mortarboard"></i>
+                    <h3>Technical Trainers</h3>
+                    <p>
+                        Industrial technical trainers and subject
+                        matter experts across engineering disciplines.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="network-note reveal">
+
+            <p>
+                Depending on project requirements, we collaborate
+                with suitably qualified professionals to deliver
+                specialised, practical and cost-effective engineering
+                solutions.
+            </p>
+
+        </div>
+
+        <div class="text-center mt-4 reveal">
+
+            <a href="#consultant-registration" class="primary-btn">
+                Join Our Consulting Network
+                <i class="bi bi-arrow-down"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONSULTANT REGISTRATION FORM
+===================================== -->
+
+<section class="section-padding consultant-form-section"
+    id="consultant-registration">
+
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+
+            <span class="section-tag">Professional Collaboration</span>
+
+            <h2 class="section-title">
+                Join Our Consulting Network
+            </h2>
+
+            <p class="section-description mx-auto"
+                style="max-width:650px;">
+
+                Are you an experienced engineering professional,
+                independent consultant or technical specialist?
+
+                Share your professional profile and areas of expertise
+                to explore potential collaboration opportunities
+                with AIM Opex Solutions.
+
+            </p>
+
+        </div>
+
+        <div class="consultant-form-box reveal">
+
+            <form id="consultantRegistrationForm"
+                action="YOUR_FORM_ENDPOINT"
+                method="POST"
+                enctype="multipart/form-data">
+
+                <!-- PERSONAL DETAILS -->
+
+                <h3 class="form-section-heading">
+                    <i class="bi bi-person me-2"></i>
+                    Personal Details
+                </h3>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label for="consultant-name" class="form-label">
+                            Full Name <span class="required-mark">*</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="consultant-name" name="full_name"
+                            placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="consultant-email" class="form-label">
+                            Email Address <span class="required-mark">*</span>
+                        </label>
+                        <input type="email" class="form-control"
+                            id="consultant-email" name="email"
+                            placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="consultant-phone" class="form-label">
+                            Phone / WhatsApp <span class="required-mark">*</span>
+                        </label>
+                        <input type="tel" class="form-control"
+                            id="consultant-phone" name="phone"
+                            placeholder="+91 98765 43210"
+                            autocomplete="tel" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="consultant-country" class="form-label">
+                            Country <span class="required-mark">*</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="consultant-country" name="country"
+                            placeholder="Enter your country" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="consultant-city" class="form-label">
+                            City <span class="required-mark">*</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="consultant-city" name="city"
+                            placeholder="Enter your city" required>
+                    </div>
+
+                </div>
+
+
+                <!-- PROFESSIONAL DETAILS -->
+
+                <h3 class="form-section-heading">
+                    <i class="bi bi-briefcase me-2"></i>
+                    Professional Details
+                </h3>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label for="professional-role" class="form-label">
+                            Current Professional Role
+                            <span class="required-mark">*</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="professional-role" name="professional_role"
+                            placeholder="e.g. Welding Engineer, NDT Specialist"
+                            required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="organisation" class="form-label">
+                            Current Organisation
+                            <span class="optional-mark">(Optional)</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="organisation" name="organisation"
+                            placeholder="Company / Organisation">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="experience-years" class="form-label">
+                            Total Years of Experience
+                            <span class="required-mark">*</span>
+                        </label>
+                        <select class="form-select"
+                            id="experience-years" name="experience_years"
+                            required>
+                            <option value="" selected disabled>
+                                Select experience
+                            </option>
+                            <option>Below 2 years</option>
+                            <option>2–5 years</option>
+                            <option>5–10 years</option>
+                            <option>10–15 years</option>
+                            <option>15–20 years</option>
+                            <option>Above 20 years</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="qualification" class="form-label">
+                            Highest Educational Qualification
+                            <span class="required-mark">*</span>
+                        </label>
+                        <input type="text" class="form-control"
+                            id="qualification" name="qualification"
+                            placeholder="e.g. B.Tech, M.Tech, Diploma"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <!-- AREA OF EXPERTISE -->
+
+                <h3 class="form-section-heading">
+                    <i class="bi bi-tools me-2"></i>
+                    Areas of Expertise
+                    <span class="optional-mark">(Select all applicable)</span>
+                </h3>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-iwe"
+                                name="expertise[]" value="International Welding Engineer (IWE)">
+                            <label for="exp-iwe">
+                                International Welding Engineer (IWE)
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-cwe"
+                                name="expertise[]" value="Certified Welding Engineer (CWE)">
+                            <label for="exp-cwe">
+                                Certified Welding Engineer (CWE)
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-inspection"
+                                name="expertise[]" value="Welding Inspection">
+                            <label for="exp-inspection">
+                                Welding Inspection
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-ndt"
+                                name="expertise[]" value="NDT">
+                            <label for="exp-ndt">
+                                Non-Destructive Testing (NDT)
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-metallurgy"
+                                name="expertise[]" value="Metallurgy and Materials Engineering">
+                            <label for="exp-metallurgy">
+                                Metallurgy &amp; Materials Engineering
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-quality"
+                                name="expertise[]" value="Quality Management">
+                            <label for="exp-quality">
+                                Quality Management &amp; Certification Systems
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-manufacturing"
+                                name="expertise[]" value="Manufacturing and Fabrication">
+                            <label for="exp-manufacturing">
+                                Manufacturing &amp; Fabrication
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-lean"
+                                name="expertise[]" value="Lean and Six Sigma">
+                            <label for="exp-lean">
+                                Lean &amp; Six Sigma
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-operational"
+                                name="expertise[]" value="Operational Excellence">
+                            <label for="exp-operational">
+                                Operational Excellence
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="exp-training"
+                                name="expertise[]" value="Industrial Technical Training">
+                            <label for="exp-training">
+                                Industrial Technical Training
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="other-expertise" class="form-label">
+                            Other Areas of Expertise
+                            <span class="optional-mark">(Optional)</span>
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="other-expertise" name="other_expertise"
+                            placeholder="Mention any other specialisation">
+
+                    </div>
+
+                </div>
+
+
+                <!-- INDUSTRY EXPERIENCE -->
+
+                <h3 class="form-section-heading">
+                    <i class="bi bi-building me-2"></i>
+                    Industry Experience
+                    <span class="optional-mark">(Select all applicable)</span>
+                </h3>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-oil"
+                                name="industries[]" value="Oil and Gas">
+                            <label for="industry-oil">Oil &amp; Gas</label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-power"
+                                name="industries[]" value="Power Generation">
+                            <label for="industry-power">Power Generation</label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-renewable"
+                                name="industries[]" value="Renewable Energy">
+                            <label for="industry-renewable">Renewable Energy</label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-pressure"
+                                name="industries[]" value="Pressure Equipment">
+                            <label for="industry-pressure">Pressure Equipment</label>
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-fabrication"
+                                name="industries[]" value="Heavy Fabrication">
+                            <label for="industry-fabrication">Heavy Fabrication</label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-manufacturing"
+                                name="industries[]" value="Industrial Manufacturing">
+                            <label for="industry-manufacturing">
+                                Industrial Manufacturing
+                            </label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-epc"
+                                name="industries[]" value="EPC and Construction">
+                            <label for="industry-epc">EPC &amp; Construction</label>
+                        </div>
+
+                        <div class="form-check-custom">
+                            <input type="checkbox" id="industry-other"
+                                name="industries[]" value="Other Industries">
+                            <label for="industry-other">Other Industries</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COLLABORATION DETAILS -->
+
+                <h3 class="form-section-heading">
+                    <i class="bi bi-people me-2"></i>
+                    Collaboration Preferences
+                </h3>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <label for="collaboration-type" class="form-label">
+                            Type of Collaboration Interested In
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <select class="form-select"
+                            id="collaboration-type"
+                            name="collaboration_type" required>
+
+                            <option value="" selected disabled>
+                                Select collaboration type
+                            </option>
+
+                            <option value="Independent Consultancy">
+                                Independent Consultancy
+                            </option>
+
+                            <option value="Project-Based Collaboration">
+                                Project-Based Collaboration
+                            </option>
+
+                            <option value="Technical Training">
+                                Technical Training
+                            </option>
+
+                            <option value="Technical Advisory">
+                                Technical Advisory
+                            </option>
+
+                            <option value="Subject Matter Expertise">
+                                Subject Matter Expertise
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="working-mode" class="form-label">
+                            Preferred Working Mode
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <select class="form-select"
+                            id="working-mode" name="working_mode" required>
+
+                            <option value="" selected disabled>
+                                Select working mode
+                            </option>
+
+                            <option value="Online / Remote">
+                                Online / Remote
+                            </option>
+
+                            <option value="On-site">
+                                On-site
+                            </option>
+
+                            <option value="Hybrid">
+                                Hybrid
+                            </option>
+
+                            <option value="Flexible">
+                                Flexible
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="availability" class="form-label">
+                            Availability
+                            <span class="required-mark">*</span>
+                        </label>
+
+                        <select class="form-select"
+                            id="availability" name="availability" required>
+
+                            <option value="" selected disabled>
+                                Select availability
+                            </option>
+
+                            <option value="Immediately Available">
+                                Immediately Available
+                            </option>
+
+                            <option value="Within One Month">
+                                Within One Month
+                            </option>
+
+                            <option value="Within Three Months">
+                                Within Three Months
+                            </option>
+
+                            <option value="On Project Basis">
+                                On Project Basis
+                            </option>
+
+                            <option value="To Be Discussed">
+                                To Be Discussed
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="linkedin" class="form-label">
+                            LinkedIn Profile
+                            <span class="optional-mark">(Optional)</span>
+                        </label>
+
+                        <input type="url" class="form-control"
+                            id="linkedin" name="linkedin"
+                            placeholder="https://www.linkedin.com/in/your-profile">
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="resume" class="form-label">
+                            Upload CV / Resume
+                            <span class="optional-mark">(Optional)</span>
+                        </label>
+
+                        <input type="file" class="form-control"
+                            id="resume" name="resume"
+                            accept=".pdf,.doc,.docx">
+
+                        <p class="form-help-text">
+                            Accepted formats: PDF, DOC and DOCX.
+                            Maximum file size depends on the form service.
+                        </p>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="additional-info" class="form-label">
+                            Additional Information
+                            <span class="optional-mark">(Optional)</span>
+                        </label>
+
+                        <textarea class="form-control"
+                            id="additional-info"
+                            name="additional_information"
+                            placeholder="Share your specialised skills, certifications, project experience or other relevant information."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONSENT -->
+
+                <h3 class="form-section-heading">
+                    Confirmation
+                </h3>
+
+                <div class="form-check-custom">
+
+                    <input type="checkbox" id="information-consent"
+                        name="information_consent" value="Yes" required>
+
+                    <label for="information-consent">
+                        I confirm that the information provided is
+                        accurate and agree to be contacted by AIM Opex
+                        Solutions regarding potential professional
+                        collaboration opportunities.
+                        <span class="required-mark">*</span>
+                    </label>
+
+                </div>
+
+                <p class="form-help-text mb-4">
+                    Submission of this form expresses your interest
+                    in joining our consulting network. It does not
+                    guarantee employment, project assignment or
+                    collaboration.
+                </p>
+
+                <div class="text-center">
+
+                    <button type="submit" class="consultant-submit-btn">
+                        Submit Professional Profile
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
 
 
 <!-- GLOBAL OUTLOOK -->
