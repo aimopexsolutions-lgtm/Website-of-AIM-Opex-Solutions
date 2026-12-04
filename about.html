@@ -1481,13 +1481,12 @@
     }
 }
 
-        /* =====================================
+     /* =====================================
    COURSE ANNOUNCEMENT MARQUEE
 ===================================== */
 
 .course-announcement {
     position: relative;
-    top: 0;
     width: 100%;
     height: 40px;
     background: var(--navy);
@@ -1524,9 +1523,11 @@
     letter-spacing: 1px;
 }
 
+/* Blue Enquire Now Link */
 .announcement-content a {
-    color: #ff8589;
+    color: #70d9f5;
     font-weight: 800;
+    text-decoration: none;
 }
 
 .announcement-content a:hover {
@@ -1552,7 +1553,28 @@
     }
 }
 
- .coming-soon-modal {
+
+/* =====================================
+   COURSE ENQUIRY MODAL
+===================================== */
+
+.coming-soon-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(7, 24, 43, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+.coming-soon-overlay.active {
+    display: flex;
+}
+
+.coming-soon-modal {
     background: #fff;
     max-width: 440px;
     width: 100%;
@@ -1584,18 +1606,27 @@
     cursor: pointer;
 }
 
-#courseEnquiryForm input {
-    width: 100%;
-    padding: 11px 13px;
+
+
+/* Country Code + Phone */
+.phone-input-group {
+    display: flex;
+    gap: 8px;
     margin-bottom: 12px;
-    border: 1px solid #ddd;
-    border-radius: 7px;
-    outline: none;
-    font-size: 14px;
 }
 
-#courseEnquiryForm input:focus {
-    border-color: #0099cc;
+.phone-input-group select {
+    width: 115px;
+    flex-shrink: 0;
+    padding: 11px 8px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.phone-input-group input {
+    flex: 1;
+    min-width: 0;
 }
 
 .enquiry-actions {
@@ -1644,75 +1675,6 @@
         font-size: 22px;
     }
 }
-
-         /* ANIMATED COURSE ANNOUNCEMENT */
-
-.course-announcement {
-    width: 100%;
-    height: 40px;
-    overflow: hidden;
-    background: #102b49;
-    color: #fff;
-    padding: 10px 0;
-    white-space: nowrap;
-    position: relative;
-    z-index: 1001;
-}
-        .announcement-track {
-    display: flex;
-    width: max-content;
-    animation: announcementScroll 25s linear infinite;
-}
-
-.announcement-content {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding-right: 55px;
-    font-size: 13px;
-}
-
-.announcement-badge {
-    background: #0099cc;
-    color: #fff;
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-}
-
-.announcement-content a {
-    color: #70d9f5;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.announcement-content a:hover {
-    color: #fff;
-}
-
-@keyframes announcementScroll {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-.course-announcement:hover .announcement-track {
-    animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .announcement-track {
-        animation: none;
-    }
-}
-
-
 
         
 
