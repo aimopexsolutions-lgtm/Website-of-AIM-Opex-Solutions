@@ -2063,6 +2063,23 @@ p {
     }
 }
 
+        /* FIX: NAVBAR STAYS AT THE VERY TOP */
+
+.main-navbar {
+    top: 0 !important;
+}
+
+/* Keep announcement bar visible above navbar initially */
+.course-announcement {
+    position: relative;
+    z-index: 1001;
+}
+
+/* Navbar stays at the top while scrolling */
+.main-navbar.scrolled {
+    top: 0 !important;
+}
+
 
     </style>
 
@@ -2085,6 +2102,24 @@ p {
         </div>
 
         <div class="announcement-content" aria-hidden="true">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#cswip-course"
+               onclick="showComingSoon(); return false;">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="announcement-content">
+            <span class="announcement-badge">ADMISSIONS OPEN</span>
+            <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
+            <a href="#cswip-course"
+               onclick="showComingSoon(); return false;">
+                Enquire Now <i class="bi bi-arrow-up-right"></i>
+            </a>
+        </div>
+
+        <div class="announcement-content">
             <span class="announcement-badge">ADMISSIONS OPEN</span>
             <span>CSWIP 3.1 Online Coaching – Upcoming Batch</span>
             <a href="#cswip-course"
