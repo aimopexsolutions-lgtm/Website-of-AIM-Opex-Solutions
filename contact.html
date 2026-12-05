@@ -1766,7 +1766,16 @@
         </div>
 
 
-        <form id="aimEnquiryForm">
+       <form id="aimEnquiryForm"  action="https://formsubmit.co/info@aimopex.com"  method="POST">
+
+            <!-- FormSubmit Configuration -->
+
+    <input type="hidden" name="_subject"
+           value="New Website Enquiry - AIM Opex Solutions">
+
+    <input type="hidden" name="_template" value="table">
+
+    <input type="hidden" name="_captcha" value="true">
 
             <!-- PERSONAL DETAILS -->
 
@@ -1845,7 +1854,7 @@
                 <!--new addition-->
                 <div class="col-md-6">
                     <label class="form-label" for="country">
-                        Country *
+                       Country <span class="required-mark">*</span>
                     </label>
 
                     <div class="input-icon-wrap">
@@ -1859,10 +1868,11 @@
                             autocomplete="country-name"
                             required>
                     </div>
+                </div>
                     
                     <div class="col-md-6">
                         <label for="city" class="form-label">
-                            City *
+                            City <span class="required-mark">*</span>
                         </label>
                     
                         <input
@@ -2561,28 +2571,29 @@
         });
 
 
-        // ENQUIRY FORM FRONT-END VALIDATION
+      // ENQUIRY FORM VALIDATION
 
-        const enquiryForm = document.getElementById("aimEnquiryForm");
-        const formStatus = document.getElementById("formStatus");
+const enquiryForm = document.getElementById("aimEnquiryForm");
+const formStatus = document.getElementById("formStatus");
 
-        enquiryForm.addEventListener("submit", function(event) {
-            event.preventDefault();
+enquiryForm.addEventListener("submit", function(event) {
 
-            if (!enquiryForm.checkValidity()) {
-                enquiryForm.reportValidity();
-                return;
-            }
+    if (!enquiryForm.checkValidity()) {
+        event.preventDefault();
+        enquiryForm.reportValidity();
+        return;
+    }
 
-            formStatus.className = "form-status show success";
-            formStatus.textContent =
-                "Your details have been validated in this browser. The form is not connected to an email service yet, so no enquiry has been sent. Please connect the form to your email service or backend before publishing.";
+    formStatus.className = "form-status show success";
+    formStatus.textContent =
+        "Your enquiry is being submitted. Please wait...";
 
-            formStatus.scrollIntoView({
-                behavior: "smooth",
-                block: "nearest"
-            });
-        });
+    const submitBtn = document.getElementById("submitBtn");
+
+    submitBtn.disabled = true;
+    submitBtn.querySelector("span").textContent = "Submitting...";
+
+});
 
 
         // PREFILL ENQUIRY TYPE FROM URL
