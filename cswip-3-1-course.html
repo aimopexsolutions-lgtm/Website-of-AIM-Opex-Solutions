@@ -1067,6 +1067,33 @@
     }
 }
 
+            /* NAVBAR - NO ANNOUNCEMENT BAR */
+
+.main-navbar {
+    position: fixed;
+    top: 0 !important;
+    left: 0;
+    width: 100%;
+    z-index: 1050;
+}
+
+/* Mobile toggle icon */
+.main-navbar .navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.main-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.main-navbar.scrolled .navbar-toggler {
+    border-color: #dfe5e9;
+}
+
+.main-navbar.scrolled .navbar-toggler-icon {
+    filter: none;
+}
+
 
     </style>
 </head>
