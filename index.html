@@ -2063,19 +2063,19 @@ p {
     }
 }
 
-        /* FIX: NAVBAR STAYS AT THE VERY TOP */
+  .course-announcement {
+    position: relative;
+    height: 40px;
+    margin: 0;
+    padding: 0;
+}
 
 .main-navbar {
-    top: 0 !important;
+    top: 40px;
+    margin-top: 0 !important;
+    transition: top 0.3s ease;
 }
 
-/* Keep announcement bar visible above navbar initially */
-.course-announcement {
-    position: relative;
-    z-index: 1001;
-}
-
-/* Navbar stays at the top while scrolling */
 .main-navbar.scrolled {
     top: 0 !important;
 }
