@@ -707,58 +707,303 @@
                 width: 100%;
             }
         }
+
+         /* ==============================
+           NAVBAR
+        ============================== */
+
+        .main-navbar {
+            background: rgba(255, 255, 255, 0.97);
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(16, 36, 58, 0.07);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            top: 40px;
+        }
+
+        .main-navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 5px 25px rgba(16, 36, 58, 0.08);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-symbol {
+            width: 46px;
+            height: 46px;
+            background: var(--navy);
+            color: var(--amber);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--heading-font);
+            font-size: 18px;
+            font-weight: 800;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .brand-symbol::after {
+            content: "";
+            position: absolute;
+            width: 30px;
+            height: 3px;
+            background: var(--amber);
+            bottom: 8px;
+            left: 8px;
+        }
+
+        .brand-name {
+            font-family: var(--heading-font);
+            font-weight: 800;
+            color: var(--navy);
+            font-size: 18px;
+            line-height: 1.2;
+        }
+
+        .brand-subtitle {
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: var(--steel);
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        .navbar-nav {
+            gap: 6px;
+        }
+
+        .navbar-nav .nav-link {
+            font-size: 13px;
+            font-weight: 600;
+            color: #46596c;
+            padding: 10px 15px !important;
+            transition: 0.3s;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--amber);
+        }
+
+        .nav-cta {
+            background: var(--navy);
+            color: white !important;
+            padding: 12px 20px !important;
+            border-radius: 5px;
+            font-size: 12px !important;
+            font-weight: 700 !important;
+            transition: 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--amber);
+            color: var(--navy) !important;
+        }
+
+        .navbar-toggler {
+            border: 1px solid var(--border);
+            padding: 8px 11px;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+  /* =====================================
+           RESPONSIVE
+        ===================================== */
+
+        @media(max-width:991px) {
+
+            .main-navbar .navbar-collapse {
+                background: var(--navy);
+                padding: 18px 20px;
+                margin-top: 12px;
+                border: 1px solid rgba(255,255,255,.12);
+            }
+
+            .main-navbar.scrolled .navbar-collapse {
+                background: white;
+            }
+
+            .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) {
+                color: #405469;
+            }
+
+            .main-navbar .navbar-nav .nav-link {
+                padding: 11px 10px !important;
+            }
+
+            .nav-cta {
+                display: inline-flex !important;
+                margin-top: 8px;
+                width: fit-content;
+            }
+             /* ==============================
+           INDUSTRIAL REFERENCE THEME
+           ============================== */
+
+        :root {
+            --navy: #102b49;
+            --navy-light: #183b5d;
+            --steel: #5d7185;
+            --steel-light: #edf1f4;
+            --amber: #e94349;
+            --amber-light: #ff6267;
+            --off-white: #f3f5f6;
+            --text: #253443;
+            --muted: #687887;
+            --border: #dfe5e9;
+        }
+
+        .main-navbar {
+            background: rgba(9, 28, 48, 0.18);
+            border-bottom: 1px solid rgba(255,255,255,0.13);
+            padding: 19px 0;
+            backdrop-filter: blur(8px);
+        }
+
+        .main-navbar .brand-name,
+        .main-navbar .brand-subtitle,
+        .main-navbar .navbar-nav .nav-link:not(.nav-cta) {
+            color: #fff;
+        }
+
+        .main-navbar .brand-symbol {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255,255,255,.85);
+            border-radius: 0;
+        }
+
+        .main-navbar .brand-symbol::after { background: #fff; }
+
+        .main-navbar .navbar-nav .nav-link:hover,
+        .main-navbar .navbar-nav .nav-link.active {
+            color: #ff777b;
+        }
+
+        .main-navbar .nav-cta {
+            background: var(--amber);
+            border-radius: 30px;
+            padding: 12px 23px !important;
+            color: #fff !important;
+        }
+
+        .main-navbar .nav-cta:hover {
+            background: #fff;
+            color: var(--navy) !important;
+        }
+
+        .main-navbar.scrolled {
+            background: rgba(255,255,255,.97);
+            border-bottom-color: rgba(16,43,73,.08);
+            box-shadow: 0 8px 30px rgba(9,28,48,.12);
+            padding: 10px 0;
+        }
+
+        .main-navbar.scrolled .brand-name { color: var(--navy); }
+        .main-navbar.scrolled .brand-subtitle { color: var(--steel); }
+        .main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) { color: #405469; }
+        .main-navbar.scrolled .brand-symbol {
+            background: var(--navy);
+            color: #fff;
+            border-color: var(--navy);
+        }
+        .main-navbar.scrolled .brand-symbol::after { background: var(--amber); }
+        .main-navbar.scrolled .navbar-toggler { border-color: var(--border); }
+        .main-navbar.scrolled .navbar-toggler i { color: var(--navy); }
+
     </style>
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
 
-    <nav class="navbar navbar-expand-lg course-navbar sticky-top">
         <div class="container">
 
-            <a class="navbar-brand" href="index.html">
-                AIM <span>OPEX</span> SOLUTIONS
+            <!-- BRAND -->
+            <a class="navbar-brand brand" href="index.html">
+
+                <div class="brand-symbol">
+                    AIM
+                </div>
+
+                <div>
+                    <div class="brand-name">
+                        AIM Opex Solutions
+                    </div>
+
+                    <div class="brand-subtitle">
+                        ENGINEERING · CONSULTANCY · TRAINING
+                    </div>
+                </div>
+
             </a>
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#courseNavbar"
-                aria-controls="courseNavbar" aria-expanded="false"
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
                 aria-label="Toggle navigation">
-                <i class="bi bi-list fs-2"></i>
+
+                <i class="bi bi-list fs-4"></i>
+
             </button>
 
-            <div class="collapse navbar-collapse" id="courseNavbar">
+
+            <!-- NAV LINKS -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
 
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
+                        <a class="nav-link" href="about.html">
+                            About Us
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html#services">Services</a>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                        <a class="nav-link" href="contact.html">
+                            Contact Us
+                        </a>
                     </li>
 
-                    <li class="nav-item ms-lg-3">
-                        <a class="nav-link nav-enquiry-btn"
-                            href="contact.html?enquiry=cswip">
-                            Register Interest
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link nav-cta" href="contact.html">
+                            Request a Consultation
+                            <i class="bi bi-arrow-up-right ms-1"></i>
                         </a>
                     </li>
 
                 </ul>
 
             </div>
+
         </div>
+
     </nav>
 
 
