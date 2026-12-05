@@ -919,92 +919,227 @@
         .main-navbar.scrolled .navbar-toggler { border-color: var(--border); }
         .main-navbar.scrolled .navbar-toggler i { color: var(--navy); }
 
+            
+/* ==============================
+   MAIN NAVBAR - SAME AS INDEX
+============================== */
+
+.main-navbar {
+    padding: 19px 0;
+    background: rgba(10, 29, 48, 0.25);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: all 0.35s ease;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-symbol {
+    font-size: 29px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -1.5px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.brand-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    margin-top: 4px;
+}
+
+.main-navbar .navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 14px;
+    transition: 0.3s ease;
+}
+
+.main-navbar .navbar-nav .nav-link:hover {
+    color: #ff7777;
+}
+
+.main-navbar .nav-cta {
+    background: #d62828;
+    color: #ffffff !important;
+    padding: 11px 19px !important;
+    border-radius: 5px;
+}
+
+.main-navbar .nav-cta:hover {
+    background: #b91f1f;
+    color: #ffffff !important;
+}
+
+/* SCROLLED NAVBAR */
+
+.main-navbar.scrolled {
+    background: #ffffff;
+    padding: 12px 0;
+    box-shadow: 0 4px 20px rgba(16, 36, 58, 0.1);
+    border-bottom: 1px solid #e8edf2;
+}
+
+.main-navbar.scrolled .brand-symbol,
+.main-navbar.scrolled .brand-name {
+    color: #10243a;
+}
+
+.main-navbar.scrolled .brand-subtitle {
+    color: #667085;
+}
+
+.main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta) {
+    color: #10243a;
+}
+
+.main-navbar.scrolled .navbar-nav .nav-link:not(.nav-cta):hover {
+    color: #d62828;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 991px) {
+
+    .main-navbar {
+        background: #102b49;
+    }
+
+    .main-navbar .navbar-collapse {
+        background: #102b49;
+        padding: 15px 20px 20px;
+        margin-top: 15px;
+        border-radius: 6px;
+    }
+
+    .main-navbar .navbar-nav .nav-link {
+        padding: 11px 5px;
+    }
+
+    .main-navbar .nav-cta {
+        display: inline-block;
+        margin-top: 8px;
+    }
+
+    .main-navbar.scrolled .navbar-collapse {
+        background: #ffffff;
+    }
+
+    .main-navbar.scrolled .navbar-toggler-icon {
+        filter: none;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .main-navbar {
+        padding: 13px 0;
+    }
+
+    .brand-symbol {
+        font-size: 25px;
+    }
+
+    .brand-name {
+        font-size: 15px;
+    }
+
+    .brand-subtitle {
+        font-size: 7px;
+    }
+}
+
+
     </style>
 </head>
 
 <body>
 
-    <nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
+    
+<!-- NAVBAR -->
 
-        <div class="container">
+<nav class="navbar navbar-expand-lg fixed-top main-navbar" id="mainNavbar">
 
-            <!-- BRAND -->
-            <a class="navbar-brand brand" href="index.html">
+    <div class="container">
 
-                <div class="brand-symbol">
-                    AIM
-                </div>
+        <a class="navbar-brand brand" href="index.html">
 
-                <div>
-                    <div class="brand-name">
-                        AIM Opex Solutions
-                    </div>
+            <div class="brand-symbol">AIM</div>
 
-                    <div class="brand-subtitle">
-                        ENGINEERING · CONSULTANCY · TRAINING
-                    </div>
-                </div>
-
-            </a>
-
-
-            <!-- MOBILE TOGGLE -->
-            <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarMenu"
-                aria-controls="navbarMenu"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-
-                <i class="bi bi-list fs-4"></i>
-
-            </button>
-
-
-            <!-- NAV LINKS -->
-            <div class="collapse navbar-collapse" id="navbarMenu">
-
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">
-                            Home
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">
-                            About Us
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">
-                            Services
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">
-                            Contact Us
-                        </a>
-                    </li>
-
-                    <li class="nav-item ms-lg-2">
-                        <a class="nav-link nav-cta" href="contact.html">
-                            Request a Consultation
-                            <i class="bi bi-arrow-up-right ms-1"></i>
-                        </a>
-                    </li>
-
-                </ul>
-
+            <div class="brand-text">
+                <span class="brand-name">Opex Solutions</span>
+                <span class="brand-subtitle">
+                    ENGINEERING · TECHNICAL · TRAINING
+                </span>
             </div>
+
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+                    <a class="nav-link nav-cta"
+                        href="contact.html?enquiry=cswip">
+                        Request a Consultation
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+                </li>
+
+            </ul>
 
         </div>
 
-    </nav>
+    </div>
+
+</nav>
+
 
 
     <!-- HERO SECTION -->
@@ -1890,6 +2025,32 @@
         // Current Year
         document.getElementById("currentYear").textContent =
             new Date().getFullYear();
+    </script>
+    <script>
+        // Navbar Scroll Effect
+
+const navbar = document.getElementById("mainNavbar");
+
+function updateNavbar() {
+    if (navbar) {
+        navbar.classList.toggle("scrolled", window.scrollY > 40);
+    }
+}
+
+window.addEventListener("scroll", updateNavbar);
+updateNavbar();
+
+// Close mobile navbar after clicking a link
+
+document.querySelectorAll("#navbarMenu .nav-link").forEach(link => {
+    link.addEventListener("click", () => {
+        const menu = document.getElementById("navbarMenu");
+
+        if (menu && menu.classList.contains("show")) {
+            bootstrap.Collapse.getOrCreateInstance(menu).hide();
+        }
+    });
+});
     </script>
 
 </body>
