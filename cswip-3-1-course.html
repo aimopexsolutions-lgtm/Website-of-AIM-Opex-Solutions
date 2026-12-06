@@ -1099,104 +1099,92 @@
 } */
 
         
-/* =================================
-   CSWIP COURSE ENQUIRY MODAL
-================================= */
+
+/* ==============================
+   COURSE ENQUIRY MODAL
+============================== */
 
 .coming-soon-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(8, 25, 43, 0.78);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    display: flex;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 15px;
     z-index: 9999;
-
-    opacity: 0;
-    visibility: hidden;
-    transition: all 0.3s ease;
 }
 
 .coming-soon-overlay.active {
-    opacity: 1;
-    visibility: visible;
+    display: flex;
 }
 
 .coming-soon-modal {
-    position: relative;
     background: #ffffff;
+    max-width: 440px;
     width: 100%;
-    max-width: 500px;
+    padding: 30px;
+    border-radius: 14px;
+    position: relative;
+    animation: modalFadeIn 0.3s ease;
     max-height: 90vh;
     overflow-y: auto;
-    padding: 38px;
-    border-radius: 16px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
-
-    transform: translateY(25px);
-    transition: transform 0.3s ease;
-}
-
-.coming-soon-overlay.active .coming-soon-modal {
-    transform: translateY(0);
 }
 
 .coming-soon-modal .hero-tag {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     color: #e94349;
-    background: #fff0f0;
-    padding: 7px 13px;
-    border-radius: 30px;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
     margin-bottom: 15px;
 }
 
+.coming-soon-modal .hero-tag::before {
+    content: "";
+    width: 32px;
+    height: 2px;
+    background: #e94349;
+    display: inline-block;
+}
+
 .coming-soon-modal h2 {
-    color: #102b49;
-    font-family: 'Manrope', sans-serif;
+    color: #263746;
+    font-family: 'Inter', sans-serif;
     font-size: 25px;
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.3;
-    margin-bottom: 12px;
+    margin: 12px 0;
 }
 
 .modal-description {
-    color: #64748b;
+    color: #666666;
     font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 24px;
+    line-height: 1.6;
+    margin-bottom: 18px;
 }
 
 .modal-close {
     position: absolute;
-    top: 15px;
-    right: 18px;
-    width: 35px;
-    height: 35px;
+    top: 10px;
+    right: 16px;
     border: none;
-    border-radius: 50%;
-    background: #f1f4f7;
-    color: #102b49;
-    font-size: 25px;
-    line-height: 1;
+    background: none;
+    color: #000000;
+    font-size: 27px;
     cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.modal-close:hover {
-    background: #e94349;
-    color: #ffffff;
 }
 
 #courseEnquiryForm {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
 }
 
 #courseEnquiryForm input,
@@ -1204,25 +1192,23 @@
     width: 100%;
     min-width: 0;
     height: 48px;
-    padding: 0 14px;
-    border: 1px solid #dce3eb;
+    padding: 0 13px;
+    border: 1px solid #dddddd;
     border-radius: 7px;
     background: #ffffff;
-    color: #102b49;
+    color: #344054;
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     outline: none;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 #courseEnquiryForm input:focus,
 #courseEnquiryForm select:focus {
-    border-color: #e94349;
-    box-shadow: 0 0 0 3px rgba(233, 67, 73, 0.10);
+    border-color: #0099cc;
 }
 
 #courseEnquiryForm input::placeholder {
-    color: #94a3b8;
+    color: #777777;
 }
 
 #courseEnquiryForm .phone-input-group {
@@ -1232,82 +1218,78 @@
 }
 
 #courseEnquiryForm .phone-input-group select {
-    flex: 0 0 115px;
+    flex: 0 0 105px;
 }
 
 #courseEnquiryForm .phone-input-group input {
     flex: 1;
+    min-width: 0;
 }
 
 .enquiry-actions {
     display: flex;
-    gap: 12px;
-    margin-top: 8px;
+    gap: 10px;
+    margin-top: 5px;
 }
 
 .enquiry-actions button {
     flex: 1;
-    min-height: 47px;
+    min-height: 46px;
+    padding: 11px 10px;
     border: none;
     border-radius: 7px;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
 }
 
 .enquiry-whatsapp {
-    background: #198754;
+    background: #25D366;
     color: #ffffff;
 }
 
 .enquiry-whatsapp:hover {
-    background: #146c43;
-    transform: translateY(-2px);
+    background: #1da851;
 }
 
 .enquiry-email {
-    background: #102b49;
+    background: #0099cc;
     color: #ffffff;
 }
 
 .enquiry-email:hover {
-    background: #183b5d;
-    transform: translateY(-2px);
+    background: #007fa8;
 }
 
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 /* MOBILE RESPONSIVE */
 
-@media (max-width: 576px) {
-
-    .coming-soon-overlay {
-        padding: 14px;
-    }
-
+@media (max-width: 480px) {
     .coming-soon-modal {
-        padding: 30px 20px;
-        border-radius: 12px;
-        max-height: 88vh;
+        padding: 25px 20px;
     }
 
     .coming-soon-modal h2 {
-        font-size: 21px;
-    }
-
-    .modal-description {
-        font-size: 13px;
+        font-size: 22px;
     }
 
     #courseEnquiryForm .phone-input-group select {
-        flex-basis: 100px;
-    }
-
-    .enquiry-actions {
-        flex-direction: column;
-        gap: 10px;
+        flex-basis: 95px;
     }
 }
+
 
 
 
@@ -1325,31 +1307,31 @@
         <div class="announcement-content">
             <span class="announcement-badge">COURSE UPDATE</span>
             <span>CSWIP 3.1 Welding Inspector Training Programme</span>
-            <a href="#course-enquiry">Enquire Now →</a>
+            <a href="#" onclick="showComingSoon(); return false;">Enquire Now →</a>
         </div>
 
         <div class="announcement-content">
             <span class="announcement-badge">COURSE UPDATE</span>
             <span>CSWIP 3.1 Welding Inspector Training Programme</span>
-            <a href="#course-enquiry">Enquire Now →</a>
+            <a href="#" onclick="showComingSoon(); return false;">Enquire Now →</a>
         </div>
 
-         <div class="announcement-content">
+        <div class="announcement-content">
             <span class="announcement-badge">COURSE UPDATE</span>
             <span>CSWIP 3.1 Welding Inspector Training Programme</span>
-            <a href="#course-enquiry">Enquire Now →</a>
+            <a href="#" onclick="showComingSoon(); return false;">Enquire Now →</a>
         </div>
 
-         <div class="announcement-content">
+        <div class="announcement-content">
             <span class="announcement-badge">COURSE UPDATE</span>
             <span>CSWIP 3.1 Welding Inspector Training Programme</span>
-            <a href="#course-enquiry">Enquire Now →</a>
+            <a href="#" onclick="showComingSoon(); return false;">Enquire Now →</a>
         </div>
 
-         <div class="announcement-content">
+        <div class="announcement-content">
             <span class="announcement-badge">COURSE UPDATE</span>
             <span>CSWIP 3.1 Welding Inspector Training Programme</span>
-            <a href="#course-enquiry">Enquire Now →</a>
+            <a href="#" onclick="showComingSoon(); return false;">Enquire Now →</a>
         </div>
 
     </div>
