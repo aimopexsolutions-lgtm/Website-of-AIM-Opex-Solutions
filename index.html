@@ -1223,6 +1223,7 @@ document.getElementById("comingSoonModal").addEventListener("click", function(e)
     }
 });
 
+
 function sendCourseEnquiry(method) {
 
     const name = document.getElementById("enquiryName").value.trim();
@@ -1256,14 +1257,22 @@ function sendCourseEnquiry(method) {
             "_blank"
         );
 
-    } else {
+    } else if (method === "email") {
 
         const emailAddress = "info@aimopex.com";
+        const subject = "CSWIP 3.1 Online Coaching Enquiry";
 
-        window.location.href =
-            `mailto:${emailAddress}?subject=${encodeURIComponent("CSWIP 3.1 Online Coaching Enquiry")}&body=${encodeURIComponent(message)}`;
+        const gmailURL =
+            `https://mail.google.com/mail/?view=cm&fs=1` +
+            `&to=${encodeURIComponent(emailAddress)}` +
+            `&su=${encodeURIComponent(subject)}` +
+            `&body=${encodeURIComponent(message)}`;
+
+        window.open(gmailURL, "_blank");
+
     }
 }
+
 </script>
 
 </body>
