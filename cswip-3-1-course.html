@@ -1098,6 +1098,218 @@
     filter: none;
 } */
 
+        
+/* =================================
+   CSWIP COURSE ENQUIRY MODAL
+================================= */
+
+.coming-soon-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 25, 43, 0.78);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.coming-soon-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.coming-soon-modal {
+    position: relative;
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 38px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    transform: translateY(25px);
+    transition: transform 0.3s ease;
+}
+
+.coming-soon-overlay.active .coming-soon-modal {
+    transform: translateY(0);
+}
+
+.coming-soon-modal .hero-tag {
+    display: inline-block;
+    color: #e94349;
+    background: #fff0f0;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.coming-soon-modal h2 {
+    color: #102b49;
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.modal-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f4f7;
+    color: #102b49;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+    background: #e94349;
+    color: #ffffff;
+}
+
+#courseEnquiryForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#courseEnquiryForm input,
+#courseEnquiryForm select {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #dce3eb;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #102b49;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#courseEnquiryForm input:focus,
+#courseEnquiryForm select:focus {
+    border-color: #e94349;
+    box-shadow: 0 0 0 3px rgba(233, 67, 73, 0.10);
+}
+
+#courseEnquiryForm input::placeholder {
+    color: #94a3b8;
+}
+
+#courseEnquiryForm .phone-input-group {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+#courseEnquiryForm .phone-input-group select {
+    flex: 0 0 115px;
+}
+
+#courseEnquiryForm .phone-input-group input {
+    flex: 1;
+}
+
+.enquiry-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.enquiry-actions button {
+    flex: 1;
+    min-height: 47px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.enquiry-whatsapp {
+    background: #198754;
+    color: #ffffff;
+}
+
+.enquiry-whatsapp:hover {
+    background: #146c43;
+    transform: translateY(-2px);
+}
+
+.enquiry-email {
+    background: #102b49;
+    color: #ffffff;
+}
+
+.enquiry-email:hover {
+    background: #183b5d;
+    transform: translateY(-2px);
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    .coming-soon-overlay {
+        padding: 14px;
+    }
+
+    .coming-soon-modal {
+        padding: 30px 20px;
+        border-radius: 12px;
+        max-height: 88vh;
+    }
+
+    .coming-soon-modal h2 {
+        font-size: 21px;
+    }
+
+    .modal-description {
+        font-size: 13px;
+    }
+
+    #courseEnquiryForm .phone-input-group select {
+        flex-basis: 100px;
+    }
+
+    .enquiry-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
 
     </style>
 </head>
@@ -2110,6 +2322,151 @@
 
     </footer>
 
+    
+<!-- CSWIP COURSE ENQUIRY MODAL -->
+
+<div class="coming-soon-overlay" id="comingSoonModal">
+
+    <div class="coming-soon-modal">
+
+        <button class="modal-close" type="button"
+            onclick="closeComingSoon()">
+            &times;
+        </button>
+
+        <span class="hero-tag">Course Enquiry</span>
+
+        <h2>CSWIP 3.1 Online Coaching</h2>
+
+        <p class="modal-description">
+            Interested in joining our upcoming course?
+            Share your details and we'll get in touch with you.
+        </p>
+
+        <form id="courseEnquiryForm">
+
+            <input type="text" id="enquiryName"
+                placeholder="Your Name" required>
+
+            <div class="phone-input-group">
+
+                <select id="enquiryCountryCode" required>
+                    <option value="+91" selected>🇮🇳 +91</option>
+                    <option value="+971">🇦🇪 +971</option>
+                    <option value="+1">🇺🇸 +1</option>
+                    <option value="+44">🇬🇧 +44</option>
+                    <option value="+966">🇸🇦 +966</option>
+                    <option value="+974">🇶🇦 +974</option>
+                    <option value="+968">🇴🇲 +968</option>
+                    <option value="+965">🇰🇼 +965</option>
+                    <option value="+973">🇧🇭 +973</option>
+                    <option value="+65">🇸🇬 +65</option>
+                </select>
+
+                <input type="tel" id="enquiryPhone"
+                    placeholder="Phone / WhatsApp Number" required>
+
+            </div>
+
+            <input type="text" id="enquiryCountry"
+                placeholder="Country" required>
+
+            <input type="text" id="enquiryCity"
+                placeholder="City" required>
+
+            <input type="email" id="enquiryEmail"
+                placeholder="Email Address (Optional)">
+
+            <div class="enquiry-actions">
+
+                <button type="button"
+                    class="enquiry-whatsapp"
+                    onclick="sendCourseEnquiry('whatsapp')">
+                    <i class="bi bi-whatsapp"></i>
+                    WhatsApp
+                </button>
+
+                <button type="button"
+                    class="enquiry-email"
+                    onclick="sendCourseEnquiry('email')">
+                    <i class="bi bi-envelope"></i>
+                    Email
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+    
+// CSWIP COURSE ENQUIRY MODAL
+
+function showComingSoon() {
+    document.getElementById("comingSoonModal").classList.add("active");
+}
+
+function closeComingSoon() {
+    document.getElementById("comingSoonModal").classList.remove("active");
+}
+
+document.getElementById("comingSoonModal").addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeComingSoon();
+    }
+});
+
+function sendCourseEnquiry(method) {
+
+    const name = document.getElementById("enquiryName").value.trim();
+    const country = document.getElementById("enquiryCountry").value.trim();
+    const city = document.getElementById("enquiryCity").value.trim();
+    const countryCode = document.getElementById("enquiryCountryCode").value;
+    const phone = document.getElementById("enquiryPhone").value.trim();
+    const email = document.getElementById("enquiryEmail").value.trim();
+
+    if (!name || !country || !city || !phone) {
+        alert("Please fill in all required fields.");
+        return;
+    }
+
+    const fullPhone = `${countryCode} ${phone}`;
+
+    const message =
+        `CSWIP 3.1 Online Coaching Enquiry\n\n` +
+        `Name: ${name}\n` +
+        `Country: ${country}\n` +
+        `City: ${city}\n` +
+        `Phone / WhatsApp: ${fullPhone}\n` +
+        `Email: ${email || "Not provided"}`;
+
+    if (method === "whatsapp") {
+
+        const whatsappNumber = "7358338535";
+
+        window.open(
+            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
+            "_blank"
+        );
+
+    } else {
+
+        const emailAddress = "YOUR_EMAIL_ADDRESS";
+
+        window.location.href =
+            `mailto:${emailAddress}?subject=${encodeURIComponent("CSWIP 3.1 Online Coaching Enquiry")}&body=${encodeURIComponent(message)}`;
+    }
+}
+
+// Open modal when announcement link points to course enquiry
+if (window.location.hash === "#course-enquiry") {
+    showComingSoon();
+}
+
+</script>
 
     <!-- BOOTSTRAP JS -->
 
